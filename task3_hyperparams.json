@@ -1,0 +1,218 @@
+{
+  "signature": {
+    "groups": [
+      "lags",
+      "rolling",
+      "calendar"
+    ],
+    "lookback": 0,
+    "folds": [
+      [
+        "2020-10-01",
+        "2020-12-31"
+      ],
+      [
+        "2021-01-01",
+        "2021-03-31"
+      ],
+      [
+        "2021-04-01",
+        "2021-06-30"
+      ]
+    ]
+  },
+  "results": {
+    "Ridge|Network": {
+      "params": {
+        "alpha": 214.23021757741054
+      },
+      "cv_mase": 0.7552165076348949,
+      "cv_mase_default": 0.7624765399801406,
+      "search_s": 0.5095111400005408,
+      "n_configs": 21
+    },
+    "Ridge|Tongxiang": {
+      "params": {
+        "alpha": 145.2824663751601
+      },
+      "cv_mase": 0.7674243708797212,
+      "cv_mase_default": 0.7706740823011168,
+      "search_s": 0.39614165000239154,
+      "n_configs": 21
+    },
+    "Ridge|Xiuzhou": {
+      "params": {
+        "alpha": 34.70266988650411
+      },
+      "cv_mase": 0.7565946762483945,
+      "cv_mase_default": 0.7569624493769375,
+      "search_s": 0.34469132099911803,
+      "n_configs": 21
+    },
+    "Ridge|Nanhu": {
+      "params": {
+        "alpha": 0.012674255898937233
+      },
+      "cv_mase": 0.6465507422231331,
+      "cv_mase_default": 0.6478625900748791,
+      "search_s": 0.34120559399889316,
+      "n_configs": 21
+    },
+    "KNN|Network": {
+      "params": {
+        "n_neighbors": 79,
+        "p": 1,
+        "weights": "distance"
+      },
+      "cv_mase": 0.7645091232674112,
+      "cv_mase_default": 0.7822222366920591,
+      "search_s": 11.528467611999076,
+      "n_configs": 21
+    },
+    "KNN|Tongxiang": {
+      "params": {
+        "n_neighbors": 79,
+        "p": 1,
+        "weights": "distance"
+      },
+      "cv_mase": 0.7748899612127197,
+      "cv_mase_default": 0.8026729867991094,
+      "search_s": 12.875768325997342,
+      "n_configs": 21
+    },
+    "KNN|Xiuzhou": {
+      "params": {
+        "n_neighbors": 66,
+        "p": 1,
+        "weights": "distance"
+      },
+      "cv_mase": 0.7816383783145308,
+      "cv_mase_default": 0.8003735428261226,
+      "search_s": 12.20417286400334,
+      "n_configs": 21
+    },
+    "KNN|Nanhu": {
+      "params": {
+        "n_neighbors": 76,
+        "p": 1,
+        "weights": "uniform"
+      },
+      "cv_mase": 0.6746660004061367,
+      "cv_mase_default": 0.7072023588751462,
+      "search_s": 11.854154619002657,
+      "n_configs": 21
+    },
+    "RF|Network": {
+      "params": {
+        "max_depth": 20,
+        "max_features": "sqrt",
+        "min_samples_leaf": 12,
+        "n_estimators": 200
+      },
+      "cv_mase": 0.7643685558851697,
+      "cv_mase_default": 0.7702592401678278,
+      "search_s": 97.94287857600284,
+      "n_configs": 11
+    },
+    "RF|Tongxiang": {
+      "params": {
+        "max_depth": 20,
+        "max_features": "sqrt",
+        "min_samples_leaf": 12,
+        "n_estimators": 200
+      },
+      "cv_mase": 0.7753663519741595,
+      "cv_mase_default": 0.7811180274989974,
+      "search_s": 104.05006574599975,
+      "n_configs": 11
+    },
+    "RF|Xiuzhou": {
+      "params": {
+        "max_depth": 20,
+        "max_features": 0.3,
+        "min_samples_leaf": 15,
+        "n_estimators": 300
+      },
+      "cv_mase": 0.7641490661911482,
+      "cv_mase_default": 0.7659471677323579,
+      "search_s": 105.55451022600027,
+      "n_configs": 11
+    },
+    "RF|Nanhu": {
+      "params": {
+        "max_depth": null,
+        "max_features": "sqrt",
+        "min_samples_leaf": 15,
+        "n_estimators": 500
+      },
+      "cv_mase": 0.6562591848433,
+      "cv_mase_default": 0.6624117922463104,
+      "search_s": 87.84927959599736,
+      "n_configs": 11
+    },
+    "LightGBM|Network": {
+      "params": {
+        "colsample_bytree": 0.5616474002791129,
+        "learning_rate": 0.010389260394630208,
+        "min_child_samples": 68,
+        "n_estimators": 473,
+        "num_leaves": 38,
+        "objective": "regression",
+        "reg_lambda": 0.04124247162072427,
+        "subsample": 0.6259568988435926
+      },
+      "cv_mase": 0.7642118424281573,
+      "cv_mase_default": 0.7661346356844579,
+      "search_s": 77.84282086099847,
+      "n_configs": 31
+    },
+    "LightGBM|Tongxiang": {
+      "params": {
+        "colsample_bytree": 0.473252772820404,
+        "learning_rate": 0.014538653263662084,
+        "min_child_samples": 71,
+        "n_estimators": 324,
+        "num_leaves": 7,
+        "objective": "regression",
+        "reg_lambda": 0.38972698898745783,
+        "subsample": 0.6002081507981263
+      },
+      "cv_mase": 0.7758230595039759,
+      "cv_mase_default": 0.7787337423686455,
+      "search_s": 75.66388083399943,
+      "n_configs": 31
+    },
+    "LightGBM|Xiuzhou": {
+      "params": {
+        "colsample_bytree": 0.6034178746292205,
+        "learning_rate": 0.01423318635740201,
+        "min_child_samples": 57,
+        "n_estimators": 307,
+        "num_leaves": 9,
+        "objective": "regression_l1",
+        "reg_lambda": 1.3167465326936145,
+        "subsample": 0.8568126584617151
+      },
+      "cv_mase": 0.7605835802829213,
+      "cv_mase_default": 0.7649778640880934,
+      "search_s": 72.19133821099967,
+      "n_configs": 31
+    },
+    "LightGBM|Nanhu": {
+      "params": {
+        "colsample_bytree": 0.5760929048308229,
+        "learning_rate": 0.005215407846129953,
+        "min_child_samples": 90,
+        "n_estimators": 491,
+        "num_leaves": 41,
+        "objective": "huber",
+        "reg_lambda": 1.2164139351417065,
+        "subsample": 0.6296178606936361
+      },
+      "cv_mase": 0.6570071351855927,
+      "cv_mase_default": 0.6852997563121382,
+      "search_s": 71.53379504899931,
+      "n_configs": 31
+    }
+  }
+}
