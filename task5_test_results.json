@@ -1,0 +1,238 @@
+{
+  "modelo_final": "ETS-opt",
+  "estrategia_hierarquica": "proporcional",
+  "teste_MASE": {
+    "SN24": {
+      "Network": 1.1137,
+      "Tongxiang": 1.0899,
+      "Xiuzhou": 1.2825,
+      "Nanhu": 1.0233,
+      "média": 1.1274
+    },
+    "SN168": {
+      "Network": 1.2603,
+      "Tongxiang": 1.1487,
+      "Xiuzhou": 1.33,
+      "Nanhu": 1.1864,
+      "média": 1.2314
+    },
+    "MA7": {
+      "Network": 0.9263,
+      "Tongxiang": 0.8513,
+      "Xiuzhou": 1.0117,
+      "Nanhu": 0.8869,
+      "média": 0.9191
+    },
+    "ETS-T2": {
+      "Network": 0.8539,
+      "Tongxiang": 0.8034,
+      "Xiuzhou": 0.9466,
+      "Nanhu": 0.8317,
+      "média": 0.8589
+    },
+    "ETS-opt": {
+      "Network": 0.8494,
+      "Tongxiang": 0.8034,
+      "Xiuzhou": 0.9466,
+      "Nanhu": 0.8317,
+      "média": 0.8578
+    },
+    "Ridge-T3": {
+      "Network": 0.8559,
+      "Tongxiang": 0.8116,
+      "Xiuzhou": 0.9547,
+      "Nanhu": 0.8542,
+      "média": 0.8691
+    },
+    "Ridge-opt": {
+      "Network": 0.8559,
+      "Tongxiang": 0.8116,
+      "Xiuzhou": 0.9547,
+      "Nanhu": 0.8542,
+      "média": 0.8691
+    },
+    "LGBM-T3": {
+      "Network": 0.871,
+      "Tongxiang": 0.8137,
+      "Xiuzhou": 0.9524,
+      "Nanhu": 0.9084,
+      "média": 0.8864
+    },
+    "LGBM-opt": {
+      "Network": 0.8661,
+      "Tongxiang": 0.8137,
+      "Xiuzhou": 0.9524,
+      "Nanhu": 0.9084,
+      "média": 0.8852
+    },
+    "ETS+Ridge": {
+      "Network": 0.8455,
+      "Tongxiang": 0.8026,
+      "Xiuzhou": 0.9466,
+      "Nanhu": 0.8542,
+      "média": 0.8622
+    },
+    "LSTM": {
+      "Network": 0.9118,
+      "Tongxiang": 0.8247,
+      "Xiuzhou": 0.9603,
+      "Nanhu": 1.0831,
+      "média": 0.945
+    },
+    "FINAL": {
+      "Network": 0.8494,
+      "Tongxiang": 0.8,
+      "Xiuzhou": 0.9448,
+      "Nanhu": 0.8269,
+      "média": 0.8553
+    }
+  },
+  "teste_MAE": {
+    "ETS+Ridge": {
+      "Nanhu": 2.1598,
+      "Network": 6.0232,
+      "Tongxiang": 3.5966,
+      "Xiuzhou": 3.9663
+    },
+    "ETS-T2": {
+      "Nanhu": 2.1031,
+      "Network": 6.0835,
+      "Tongxiang": 3.6001,
+      "Xiuzhou": 3.9663
+    },
+    "ETS-opt": {
+      "Nanhu": 2.1031,
+      "Network": 6.0513,
+      "Tongxiang": 3.6001,
+      "Xiuzhou": 3.9663
+    },
+    "FINAL": {
+      "Nanhu": 2.0907,
+      "Network": 6.0513,
+      "Tongxiang": 3.5852,
+      "Xiuzhou": 3.9586
+    },
+    "LGBM-T3": {
+      "Nanhu": 2.297,
+      "Network": 6.2047,
+      "Tongxiang": 3.6464,
+      "Xiuzhou": 3.9905
+    },
+    "LGBM-opt": {
+      "Nanhu": 2.297,
+      "Network": 6.1703,
+      "Tongxiang": 3.6464,
+      "Xiuzhou": 3.9905
+    },
+    "LSTM": {
+      "Nanhu": 2.7387,
+      "Network": 6.4959,
+      "Tongxiang": 3.6958,
+      "Xiuzhou": 4.0236
+    },
+    "MA7": {
+      "Nanhu": 2.2426,
+      "Network": 6.5989,
+      "Tongxiang": 3.815,
+      "Xiuzhou": 4.2389
+    },
+    "Ridge-T3": {
+      "Nanhu": 2.1598,
+      "Network": 6.0976,
+      "Tongxiang": 3.6369,
+      "Xiuzhou": 3.9999
+    },
+    "Ridge-opt": {
+      "Nanhu": 2.1598,
+      "Network": 6.0976,
+      "Tongxiang": 3.6369,
+      "Xiuzhou": 3.9999
+    },
+    "SN168": {
+      "Nanhu": 3.0,
+      "Network": 8.9783,
+      "Tongxiang": 5.1476,
+      "Xiuzhou": 5.5725
+    },
+    "SN24": {
+      "Nanhu": 2.5874,
+      "Network": 7.9339,
+      "Tongxiang": 4.8841,
+      "Xiuzhou": 5.3736
+    }
+  },
+  "teste_RMSE": {
+    "ETS+Ridge": {
+      "Nanhu": 3.0321,
+      "Network": 7.9377,
+      "Tongxiang": 4.7099,
+      "Xiuzhou": 5.4116
+    },
+    "ETS-T2": {
+      "Nanhu": 2.9744,
+      "Network": 8.0344,
+      "Tongxiang": 4.716,
+      "Xiuzhou": 5.4116
+    },
+    "ETS-opt": {
+      "Nanhu": 2.9744,
+      "Network": 7.9492,
+      "Tongxiang": 4.716,
+      "Xiuzhou": 5.4116
+    },
+    "FINAL": {
+      "Nanhu": 2.9206,
+      "Network": 7.9492,
+      "Tongxiang": 4.6871,
+      "Xiuzhou": 5.3359
+    },
+    "LGBM-T3": {
+      "Nanhu": 3.2479,
+      "Network": 8.2299,
+      "Tongxiang": 4.7913,
+      "Xiuzhou": 5.452
+    },
+    "LGBM-opt": {
+      "Nanhu": 3.2479,
+      "Network": 8.1792,
+      "Tongxiang": 4.7913,
+      "Xiuzhou": 5.452
+    },
+    "LSTM": {
+      "Nanhu": 3.7809,
+      "Network": 8.8134,
+      "Tongxiang": 4.8479,
+      "Xiuzhou": 5.5799
+    },
+    "MA7": {
+      "Nanhu": 3.0894,
+      "Network": 8.7,
+      "Tongxiang": 4.9932,
+      "Xiuzhou": 5.7168
+    },
+    "Ridge-T3": {
+      "Nanhu": 3.0321,
+      "Network": 8.0571,
+      "Tongxiang": 4.7683,
+      "Xiuzhou": 5.4627
+    },
+    "Ridge-opt": {
+      "Nanhu": 3.0321,
+      "Network": 8.0571,
+      "Tongxiang": 4.7683,
+      "Xiuzhou": 5.4627
+    },
+    "SN168": {
+      "Nanhu": 4.1942,
+      "Network": 11.8394,
+      "Tongxiang": 6.756,
+      "Xiuzhou": 7.5948
+    },
+    "SN24": {
+      "Nanhu": 3.7224,
+      "Network": 10.447,
+      "Tongxiang": 6.4013,
+      "Xiuzhou": 7.2643
+    }
+  }
+}

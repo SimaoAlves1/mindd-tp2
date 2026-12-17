@@ -1,0 +1,172 @@
+{
+  "modelo_final": "ETS-opt",
+  "estrategia_hierarquica": "proporcional",
+  "configuracoes": {
+    "Network": {
+      "ETS-opt": {
+        "trend": "N",
+        "lam": 0.5,
+        "window": null
+      },
+      "Ridge-opt": {
+        "alpha": 214.23021757741054,
+        "target": "log1p"
+      },
+      "LGBM-opt": {
+        "colsample_bytree": 0.4,
+        "learning_rate": 0.007634103793549758,
+        "min_child_samples": 99,
+        "n_estimators": 686,
+        "num_leaves": 62,
+        "objective": "regression",
+        "reg_lambda": 10.0,
+        "subsample": 0.6,
+        "target": "log1p"
+      },
+      "peso_ETS_na_combinacao": 0.5
+    },
+    "Tongxiang": {
+      "ETS-opt": {
+        "trend": "Z",
+        "lam": 0.0,
+        "window": null
+      },
+      "Ridge-opt": {
+        "alpha": 145.2824663751601,
+        "target": "log1p"
+      },
+      "LGBM-opt": {
+        "colsample_bytree": 0.473252772820404,
+        "learning_rate": 0.014538653263662084,
+        "min_child_samples": 71,
+        "n_estimators": 324,
+        "num_leaves": 7,
+        "objective": "regression",
+        "reg_lambda": 0.38972698898745783,
+        "subsample": 0.6002081507981263,
+        "target": "log1p"
+      },
+      "peso_ETS_na_combinacao": 0.5
+    },
+    "Xiuzhou": {
+      "ETS-opt": {
+        "trend": "Z",
+        "lam": 0.0,
+        "window": null
+      },
+      "Ridge-opt": {
+        "alpha": 34.70266988650411,
+        "target": "log1p"
+      },
+      "LGBM-opt": {
+        "colsample_bytree": 0.6034178746292205,
+        "learning_rate": 0.01423318635740201,
+        "min_child_samples": 57,
+        "n_estimators": 307,
+        "num_leaves": 9,
+        "objective": "regression_l1",
+        "reg_lambda": 1.3167465326936145,
+        "subsample": 0.8568126584617151,
+        "target": "log1p"
+      },
+      "peso_ETS_na_combinacao": 1.0
+    },
+    "Nanhu": {
+      "ETS-opt": {
+        "trend": "Z",
+        "lam": 0.0,
+        "window": null
+      },
+      "Ridge-opt": {
+        "alpha": 0.012674255898937233,
+        "target": "log1p"
+      },
+      "LGBM-opt": {
+        "colsample_bytree": 0.5760929048308229,
+        "learning_rate": 0.005215407846129953,
+        "min_child_samples": 90,
+        "n_estimators": 491,
+        "num_leaves": 41,
+        "objective": "huber",
+        "reg_lambda": 1.2164139351417065,
+        "subsample": 0.6296178606936361,
+        "target": "log1p"
+      },
+      "peso_ETS_na_combinacao": 0.0
+    }
+  },
+  "variaveis_ML": [
+    "lag_24",
+    "lag_48",
+    "lag_72",
+    "lag_96",
+    "lag_120",
+    "lag_144",
+    "lag_168",
+    "lag_336",
+    "same_hour_mean7",
+    "same_hour_std7",
+    "same_hour_min7",
+    "same_hour_max7",
+    "same_hour_mean28",
+    "roll24_mean",
+    "roll24_std",
+    "roll24_min",
+    "roll24_max",
+    "roll168_mean",
+    "roll168_std",
+    "roll168_min",
+    "roll168_max",
+    "total_D1",
+    "total_D7",
+    "h",
+    "hour_sin1",
+    "hour_cos1",
+    "hour_sin2",
+    "hour_cos2",
+    "hour_sin3",
+    "hour_cos3",
+    "dow_sin",
+    "dow_cos",
+    "is_offday",
+    "is_holiday",
+    "is_makeup_workday",
+    "offday_D1",
+    "offday_D7",
+    "tou_valley"
+  ],
+  "protocolo": "origem móvel diária às 00:00, janela expansiva desde 2020-04-01, reestimação a cada 7 origens",
+  "validacao_MASE": {
+    "MA7": {
+      "Network": 0.933,
+      "Tongxiang": 0.9145,
+      "Xiuzhou": 1.0578,
+      "Nanhu": 0.7688
+    },
+    "ETS-opt": {
+      "Network": 0.888,
+      "Tongxiang": 0.8514,
+      "Xiuzhou": 1.0096,
+      "Nanhu": 0.7628
+    },
+    "Ridge-opt": {
+      "Network": 0.9059,
+      "Tongxiang": 0.8818,
+      "Xiuzhou": 1.0182,
+      "Nanhu": 0.7706
+    },
+    "LGBM-opt": {
+      "Network": 0.9218,
+      "Tongxiang": 0.8864,
+      "Xiuzhou": 1.0296,
+      "Nanhu": 0.7823
+    },
+    "ETS+Ridge": {
+      "Network": 0.8873,
+      "Tongxiang": 0.859,
+      "Xiuzhou": 1.0096,
+      "Nanhu": 0.7706
+    }
+  },
+  "congelado_em": "2026-12-17T22:17:55"
+}
